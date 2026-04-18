@@ -17,4 +17,4 @@ With a Ph.D. in Environmental and Resource Economics and advanced skills in opti
 
 Beyond academic research, I also work with international development banks, NGOs, and industry partners to provide data-driven solutions that guide policy, investment, and operational decisions. My consulting projects have spanned circular economy,  economic impact of extreme weather, and climate risk assessment. I bring technical experience in econometrics, machine learning, geospatial analytics, and mathmatical programming (operation research), and I specialize in tailoring analytics to meet the needs of sustainability-driven organizations, environmental consultancies, and impact-focused stakeholders.
 
-<img src="/images/Core-competency.jpg" alt="Core-competency-venn" width="400" style="display:block; margin:auto;">
+<img src="/images/Venn-diagram-Core-Competency.jpg" alt="Core-competency-venn" width="400" style="display:block; margin:auto;">
